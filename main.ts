@@ -18,7 +18,7 @@ import { join } from "node:path";
 const GATE_MAX = 140;
 
 const ENTRY =
-  "Good news: backups work. Bad news: I just restored staging from March.";
+  "Good news: backups work. Bad news: I restored staging from March.";
 
 function problems(s: string): string[] {
   const out: string[] = [];
